@@ -1,8 +1,8 @@
 // ====== CONFIGURE THESE THREE VALUES ======
 const CONFIG = {
-  WHATSAPP_NUMBER: "60123456789",        // country code + number, no + no spaces
-  APPS_SCRIPT_URL: "YOUR_APPS_SCRIPT_WEB_APP_URL", // from Step 2 of README
-  AGENT_NAME: "Your Name"
+  WHATSAPP_NUMBER: "60126739328",        // country code + number, no + no spaces
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzlYCT8cpHeMeObstp4Au34hqVVkXmNgbBleWHCfFcrNzs5NrWZX3HmL7NeC3btm1cVbw/exec", // from Step 2 of README
+  AGENT_NAME: "Terence"
 };
 // ===========================================
 
