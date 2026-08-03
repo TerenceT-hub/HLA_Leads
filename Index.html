@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Insurance Quotation — Hong Leong Assurance Agent</title>
+<meta name="description" content="Get a free, no-obligation insurance quotation for Medical Card, Life, Savings & Personal Accident plans. No cold calls — WhatsApp only.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">Your Name<span>Hong Leong Assurance · Licensed Agent</span></div>
+    <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <main>
+
+    <!-- LANDING -->
+    <section class="step active" id="step-landing" data-step="landing">
+      <div class="hero">
+        <p class="eyebrow">Hong Leong Assurance Berhad · Licensed Agent Service</p>
+        <h1>Plan smarter.<br>Protect what matters.</h1>
+        <p class="quote">“The best time to plan for the unexpected was yesterday. The second best time is today.”</p>
+        <p class="hero-sub">Answer a few quick questions and I'll prepare a no-obligation quotation tailored to you — no phone calls, ever. Just WhatsApp, on your own time.</p>
+      </div>
+
+      <div class="products-grid">
+        <label class="product-card" data-product="medical">
+          <input type="checkbox" name="product" value="medical">
+          <span class="icon">🩺</span>
+          <span class="title">Medical Card</span>
+          <span class="desc">Hospitalisation & surgical coverage</span>
+        </label>
+        <label class="product-card" data-product="life">
+          <input type="checkbox" name="product" value="life">
+          <span class="icon">🛡️</span>
+          <span class="title">Life Insurance</span>
+          <span class="desc">Protection for your loved ones</span>
+        </label>
+        <label class="product-card" data-product="savings">
+          <input type="checkbox" name="product" value="savings">
+          <span class="icon">💰</span>
+          <span class="title">Savings Plan</span>
+          <span class="desc">Grow wealth with guaranteed returns</span>
+        </label>
+        <label class="product-card" data-product="pa">
+          <input type="checkbox" name="product" value="pa">
+          <span class="icon">⛑️</span>
+          <span class="title">Personal Accident</span>
+          <span class="desc">Affordable accident protection</span>
+        </label>
+      </div>
+
+      <p class="validation-msg" id="landing-error">Please select at least one product to continue.</p>
+
+      <div class="info-banner">
+        <strong>Not sure what you already have?</strong> I also provide a free <strong>Policy Consolidation & Review</strong> — send me your existing policies and I'll help you understand your coverage, gaps, and whether you're overpaying.
+      </div>
+
+      <button class="btn-primary btn-block" data-action="next">Continue</button>
+
+      <footer class="landing-footer">
+        <p>This site is independently operated by a licensed Hong Leong Assurance Berhad agent for the purpose of preparing quotations. It is not the official corporate website of Hong Leong Assurance Berhad. All products shown are underwritten by Hong Leong Assurance Berhad.</p>
+      </footer>
+    </section>
+
+    <!-- MEDICAL -->
+    <section class="step" id="step-medical" data-step="medical">
+      <h2>Medical Card</h2>
+      <p class="step-sub">Let's understand your current medical protection.</p>
+      <form id="form-medical">
+        <div class="question-block">
+          <p class="question">Do you currently have a Medical Card?</p>
+          <div class="radio-group" data-field="medical-existing">
+            <label class="radio-pill"><input type="radio" name="medical-existing" value="yes" required><span>Yes</span></label>
+            <label class="radio-pill"><input type="radio" name="medical-existing" value="no" required><span>No</span></label>
+          </div>
+        </div>
+        <div class="conditional hidden" data-parent="medical-existing" data-value="yes">
+          <label class="field">
+            <span>How much coverage do you currently have?</span>
+            <input type="text" name="medical-coverage" placeholder="e.g., RM100,000 annual limit / Room & Board RM200">
+          </label>
+        </div>
+        <div class="conditional hidden" data-parent="medical-existing" data-value="no">
+          <label class="field">
+            <span>What's your monthly budget?</span>
+            <input type="text" name="medical-budget" placeholder="e.g., RM100 - RM150 / month">
+          </label>
+          <label class="field">
+            <span>What coverage are you expecting?</span>
+            <input type="text" name="medical-expected" placeholder="e.g., RM500,000 annual limit, full hospitalisation">
+          </label>
+        </div>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- LIFE -->
+    <section class="step" id="step-life" data-step="life">
+      <h2>Life Insurance</h2>
+      <p class="step-sub">Let's check your current life protection.</p>
+      <form id="form-life">
+        <div class="question-block">
+          <p class="question">Do you currently have a Life Insurance policy?</p>
+          <div class="radio-group" data-field="life-existing">
+            <label class="radio-pill"><input type="radio" name="life-existing" value="yes" required><span>Yes</span></label>
+            <label class="radio-pill"><input type="radio" name="life-existing" value="no" required><span>No</span></label>
+          </div>
+        </div>
+        <div class="conditional hidden" data-parent="life-existing" data-value="yes">
+          <label class="field">
+            <span>How much is your current sum covered?</span>
+            <input type="text" name="life-coverage" placeholder="e.g., RM300,000 sum assured">
+          </label>
+        </div>
+        <div class="conditional hidden" data-parent="life-existing" data-value="no">
+          <label class="field">
+            <span>What's your monthly budget?</span>
+            <input type="text" name="life-budget" placeholder="e.g., RM150 - RM250 / month">
+          </label>
+          <label class="field">
+            <span>What coverage are you expecting?</span>
+            <input type="text" name="life-expected" placeholder="e.g., RM500,000 sum assured">
+          </label>
+        </div>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- SAVINGS -->
+    <section class="step" id="step-savings" data-step="savings">
+      <h2>Savings Plan</h2>
+      <p class="step-sub">Let's understand your savings goals.</p>
+      <form id="form-savings">
+        <div class="question-block">
+          <p class="question">Do you currently have a savings or investment-linked plan?</p>
+          <div class="radio-group" data-field="savings-existing">
+            <label class="radio-pill"><input type="radio" name="savings-existing" value="yes" required><span>Yes</span></label>
+            <label class="radio-pill"><input type="radio" name="savings-existing" value="no" required><span>No</span></label>
+          </div>
+        </div>
+        <div class="conditional hidden" data-parent="savings-existing" data-value="yes">
+          <label class="field">
+            <span>How much is currently covered / your plan's value?</span>
+            <input type="text" name="savings-coverage" placeholder="e.g., RM50,000 maturity value">
+          </label>
+        </div>
+        <div class="conditional hidden" data-parent="savings-existing" data-value="no">
+          <label class="field">
+            <span>What's your monthly budget?</span>
+            <input type="text" name="savings-budget" placeholder="e.g., RM200 - RM500 / month">
+          </label>
+        </div>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- PA -->
+    <section class="step" id="step-pa" data-step="pa">
+      <h2>Personal Accident</h2>
+      <p class="step-sub">Let's check your accident coverage.</p>
+      <form id="form-pa">
+        <div class="question-block">
+          <p class="question">Do you currently have Personal Accident coverage?</p>
+          <div class="radio-group" data-field="pa-existing">
+            <label class="radio-pill"><input type="radio" name="pa-existing" value="yes" required><span>Yes</span></label>
+            <label class="radio-pill"><input type="radio" name="pa-existing" value="no" required><span>No</span></label>
+          </div>
+        </div>
+        <div class="conditional hidden" data-parent="pa-existing" data-value="yes">
+          <label class="field">
+            <span>How much is currently covered?</span>
+            <input type="text" name="pa-coverage" placeholder="e.g., RM100,000 accidental death benefit">
+          </label>
+        </div>
+        <div class="conditional hidden" data-parent="pa-existing" data-value="no">
+          <label class="field">
+            <span>What's your monthly budget?</span>
+            <input type="text" name="pa-budget" placeholder="e.g., RM30 - RM50 / month">
+          </label>
+          <label class="field">
+            <span>What coverage are you expecting?</span>
+            <input type="text" name="pa-expected" placeholder="e.g., RM200,000 accidental death benefit">
+          </label>
+        </div>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- PERSONAL INFO -->
+    <section class="step" id="step-personal" data-step="personal">
+      <h2>A Little About You</h2>
+      <p class="step-sub">These details help ensure your quotation is accurate — premiums vary by age, gender, and occupation.</p>
+      <form id="form-personal">
+        <label class="field">
+          <span>Full Name</span>
+          <input type="text" name="name" required placeholder="As per NRIC/Passport">
+        </label>
+        <label class="field">
+          <span>Date of Birth <em>(affects premium)</em></span>
+          <input type="date" name="dob" required>
+        </label>
+        <label class="field">
+          <span>Gender <em>(affects premium)</em></span>
+          <select name="gender" required>
+            <option value="" disabled selected>Select</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Occupation <em>(affects premium)</em></span>
+          <input type="text" name="occupation" required placeholder="e.g., Office Executive, Rider, Engineer">
+        </label>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="step" id="step-disclaimer" data-step="disclaimer">
+      <h2>Your Privacy, Respected</h2>
+      <div class="disclaimer-list">
+        <div class="disclaimer-item"><span class="emoji">📵</span><div><strong>No cold calls, ever.</strong> We will never phone you.</div></div>
+        <div class="disclaimer-item"><span class="emoji">💬</span><div><strong>WhatsApp only.</strong> All follow-ups happen on WhatsApp, at your convenience.</div></div>
+        <div class="disclaimer-item"><span class="emoji">🔒</span><div><strong>Your data stays private.</strong> We do not sell or share your information with any third party.</div></div>
+        <div class="disclaimer-item"><span class="emoji">🆓</span><div><strong>No obligation.</strong> This is a free quotation service — you decide if and when to proceed.</div></div>
+      </div>
+      <form id="form-disclaimer">
+        <label class="checkbox-field">
+          <input type="checkbox" name="agree" required>
+          <span>I understand and agree to be contacted via WhatsApp only.</span>
+        </label>
+      </form>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </section>
+
+    <!-- REVIEW -->
+    <section class="step" id="step-review" data-step="review">
+      <h2>Review & Send</h2>
+      <p class="step-sub">Here's a summary of what you've shared. Tap the button below to send it to me via WhatsApp.</p>
+      <div id="review-summary" class="review-summary"></div>
+      <div class="step-actions">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" id="submit-btn">Send via WhatsApp →</button>
+      </div>
+      <div id="submit-status" class="submit-status hidden"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
